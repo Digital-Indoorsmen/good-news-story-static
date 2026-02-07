@@ -1,0 +1,76 @@
+/*
+ Theme Name:     The Good News Story
+ Theme URI:      
+ Description:    Page Builder Framework Child Theme for The Good News Story
+ Author:         Clay Bitner
+ Author URI:     https://gracesask.com
+ Template:       page-builder-framework
+ Version:        1
+*/
+
+/*@import url("/wp-content/themes/page-builder-framework/style.css");*/
+/* @import url("/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin.css"); */
+@import url('https://fonts.googleapis.com/css?family=Jost&display=swap');
+@import url("https://use.typekit.net/ppc8mxz.css");
+
+/* Theme customization starts here
+-------------------------------------------------------------- */
+
+body, input[type=text], select, textarea, p { font-family: "Adobe Jenson Pro", "Times New Roman", serif !important; }
+h1, h2, h3, h4, h5, h6, a, .es-button, .btn, nav, section.location, .fg-sermon-button, .fg-save-buttons, .fg-sermon-button-sm { font-family: "Jost", "Montserrat", sans-serif !important; }
+
+.yikes-easy-mc-form .submit-button-inline-label .yikes-easy-mc-submit-button.btn, .btn:hover {
+    background: #3C3D3F;
+    border-color: #3C3D3F;
+    color: #fff;
+    border-radius: 4px;
+    white-space: normal;
+    box-shadow: 0 4px 6px rgb(50 50 93 / 11%), 0 1px 3px rgb(0 0 0 / 8%);
+    margin-top: -0.25em;
+}
+
+.yikes-easy-mc-form .submit-button-inline-label .yikes-easy-mc-submit-button.btn:hover, .btn:hover {
+    background: #414141;
+    border-color: #414141;
+    color: #fff;
+    border-radius: 4px;
+    white-space: normal;
+    box-shadow: 0 4px 6px rgb(50 50 93 / 11%), 0 1px 3px rgb(0 0 0 / 8%);
+    margin-top: -0.25em;
+}
+
+.elementor-widget-multiline-button .multiline-button-text-wrapper {
+    text-align: left;
+    -webkit-box-ordinal-group: 3;
+    -ms-flex-order: 2;
+    order: 2;
+}
+
+.elementor-widget-multiline-button .multiline-button-text-wrapper .text-line-1 {
+    display: block;
+}
+
+.elementor-widget-multiline-button .elementor-button-content-wrapper {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+}
+
+.elementor-widget-multiline-button .elementor-button-icon {
+    display: inline-block;
+    line-height: 1;
+    text-align: center;
+}
+
+.elementor-widget-multiline-button .elementor-align-icon-left {
+    margin-right: 10px;
+    -webkit-box-ordinal-group: 2;
+    -ms-flex-order: 1;
+    order: 1;
+}

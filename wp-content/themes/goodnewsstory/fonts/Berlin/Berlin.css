@@ -1,0 +1,48 @@
+@font-face {
+    font-family: 'Berlin';
+    src: url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-ExtraBold.eot');
+    src: url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-ExtraBold.eot#iefix') format('embedded-opentype'),
+        url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-ExtraBold.woff2') format('woff2'),
+        url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-ExtraBold.woff') format('woff'),
+        url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-ExtraBold.svg#Berlin-ExtraBold') format('svg');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Berlin';
+    src: url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-Bold.eot');
+    src: url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-Bold.eot#iefix') format('embedded-opentype'),
+        url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-Bold.woff2') format('woff2'),
+        url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-Bold.woff') format('woff'),
+        url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-Bold.svg#Berlin-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Berlin';
+    src: url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-Regular.eot');
+    src: url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-Regular.eot#iefix') format('embedded-opentype'),
+        url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-Regular.woff2') format('woff2'),
+        url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-Regular.woff') format('woff'),
+        url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-Regular.svg#Berlin-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Berlin';
+    src: url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-Light.eot');
+    src: url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-Light.eot#iefix') format('embedded-opentype'),
+        url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-Light.woff2') format('woff2'),
+        url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-Light.woff') format('woff'),
+        url('/wp-content/themes/goodnewsstory/fonts/Berlin/Berlin-Light.svg#Berlin-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
