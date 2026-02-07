@@ -74,3 +74,89 @@ h1, h2, h3, h4, h5, h6, a, .es-button, .btn, nav, section.location, .fg-sermon-b
     -ms-flex-order: 1;
     order: 1;
 }
+
+/* Remove play-circle icon from Watch buttons everywhere */
+svg.ha-btn-icon.e-font-icon-svg.e-fas-play-circle {
+    display: none !important;
+}
+
+/* Shared static Mailchimp signup form styling (replaces old Yikes form) */
+.gns-mailchimp-signup {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.gns-mailchimp-description {
+    margin: 0 0 10px;
+}
+
+.gns-mailchimp-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.gns-mailchimp-field {
+    flex: 1 1 auto;
+}
+
+.gns-mailchimp-field input[type="email"] {
+    width: 100%;
+    height: 42px;
+    border: 1px solid #d7d7d7;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-family: "Jost", "Montserrat", sans-serif;
+    font-size: 14px;
+}
+
+.gns-mailchimp-submit {
+    flex: 0 0 auto;
+    margin-top: 0;
+    background: #3C3D3F;
+    color: #fff;
+    border: 1px solid #3C3D3F;
+    border-radius: 4px;
+    box-shadow: 0 4px 6px rgb(50 50 93 / 11%), 0 1px 3px rgb(0 0 0 / 8%);
+    cursor: pointer;
+}
+
+.gns-mailchimp-submit:hover,
+.gns-mailchimp-submit:focus {
+    background: #414141;
+    color: #fff;
+    border-color: #414141;
+}
+
+.gns-mailchimp-trap {
+    position: absolute;
+    left: -5000px;
+}
+
+@media (max-width: 768px) {
+    .gns-mailchimp-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .gns-mailchimp-submit {
+        width: 100%;
+    }
+}
+
+/* Fallback menu icons if wpbf icon font fails to load */
+.wpbff-arrow-down:before {
+    content: "\25BE" !important;
+    font-family: inherit !important;
+}
+
+.wpbff-hamburger:before {
+    content: "\2630" !important;
+    font-family: inherit !important;
+}
+
+.wpbff-times:before {
+    content: "\00D7" !important;
+    font-family: inherit !important;
+}
