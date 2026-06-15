@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Episode List UX Pattern Reference</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+	<main>
+		<h1>Episode List UX Pattern Reference</h1>
+		<p>This file documents the Good News Story episode-list pattern used after the Elementor export.</p>
+
+		<section>
+			<h2>Optional Digging Deeper Videos</h2>
+			<p>Add <code>gns-episode-optional-heading</code> immediately before each optional Digging Deeper group.</p>
+			<p>Add <code>gns-episode-optional-card</code> to every Digging Deeper card in the Episode List.</p>
+		</section>
+
+		<section>
+			<h2>Current Episode</h2>
+			<p>Add <code>gns-episode-current-card</code> to the current page's card inside the Episode List.</p>
+			<p>Add <code>aria-current="page"</code> to that card's watch link.</p>
+		</section>
+
+		<section>
+			<h2>Best Next Video</h2>
+			<p>Add <code>gns-watch-next-card--primary</code> to the recommended Watch Next card.</p>
+			<p>Use the green outline only for the best next core step, not for optional-only groups.</p>
+		</section>
+
+		<section>
+			<h2>Digging Deeper Pages</h2>
+			<p>Use <code>gns-session-next--deeper</code> for Digging Deeper Watch Next sections.</p>
+			<p>Do not include the current Digging Deeper video in its own Watch Next list.</p>
+			<p>After <code>session-01a-digging-deeper</code>, make Session Two the primary next step.</p>
+			<p>After <code>session-05a</code> through <code>session-05d</code>, make Session Six the primary next step.</p>
+			<p>For the remaining Session Five deeper dives, keep the optional card order moving forward in a loop: 5a shows b, c, d; 5b shows c, d, a; 5c shows d, a, b; 5d shows a, b, c.</p>
+		</section>
+	</main>
+</body>
+</html>
