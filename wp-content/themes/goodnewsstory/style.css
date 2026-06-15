@@ -561,6 +561,315 @@ svg.ha-btn-icon.e-font-icon-svg.e-fas-play-circle {
     box-shadow: 0 2px 10px rgba(36, 36, 36, 0.22);
 }
 
+.wpbf-episode-list .gns-episode-list-legacy {
+    display: none;
+}
+
+.gns-course-map {
+    padding: 52px 20px 70px;
+}
+
+.gns-course-map .elementor-container {
+    max-width: 1040px;
+}
+
+.gns-course-map__intro {
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+.gns-course-map__intro h2,
+.gns-course-optional__header h3,
+.gns-course-card__label,
+.gns-course-card__title,
+.gns-course-card__subtitle,
+.gns-course-card__action,
+.gns-course-card__number {
+    font-family: "Jost", "Montserrat", sans-serif;
+}
+
+.gns-course-map__intro h2 {
+    margin: 0 0 12px;
+    color: #3c3d3f;
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.12;
+}
+
+.gns-course-map__intro p {
+    max-width: 760px;
+    margin: 0;
+    color: #3c3d3f;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.gns-course-map__path {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+}
+
+.elementor .gns-course-card {
+    position: relative;
+    display: flex;
+    min-height: 176px;
+    overflow: hidden;
+    color: #e0ddc2;
+    text-decoration: none;
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 5px;
+    box-shadow: 0 3px 40px rgba(36, 36, 36, 0.1);
+    transform: scale(1);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.gns-course-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(60, 61, 63, 0.82);
+    transition: background 0.2s ease;
+}
+
+.elementor .gns-course-card:hover,
+.elementor .gns-course-card:focus {
+    color: #e0ddc2;
+    text-decoration: none;
+    box-shadow: 0 8px 42px rgba(36, 36, 36, 0.18);
+    transform: scale(1.035);
+}
+
+.gns-course-card:hover::before,
+.gns-course-card:focus::before {
+    background: rgba(60, 61, 63, 0.68);
+}
+
+.gns-course-card--main {
+    align-items: flex-end;
+    padding: 18px;
+}
+
+.gns-course-card--start {
+    outline: 3px solid #4f9d73;
+    outline-offset: 0;
+}
+
+.gns-course-card__number {
+    position: absolute;
+    z-index: 1;
+    top: 14px;
+    left: 14px;
+    display: grid;
+    width: 32px;
+    height: 32px;
+    place-items: center;
+    border-radius: 50%;
+    background: #e0ddc2;
+    color: #3c3d3f;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.gns-course-card__content,
+.gns-course-card--optional .gns-course-card__title,
+.gns-course-card--optional .gns-course-card__action {
+    position: relative;
+    z-index: 1;
+}
+
+.gns-course-card__content {
+    display: grid;
+    gap: 4px;
+    padding-top: 44px;
+}
+
+.gns-course-card__label {
+    width: fit-content;
+    padding: 4px 7px;
+    border-radius: 4px;
+    background: #4f9d73;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.gns-course-card__title {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.1;
+}
+
+.gns-course-card__subtitle {
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.gns-course-card__action {
+    color: #4f9d73;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.gns-course-optional {
+    position: relative;
+    grid-column: span 2;
+    padding: 4px 0 0 28px;
+    border-left: 3px solid rgba(79, 157, 115, 0.45);
+}
+
+.gns-course-optional--branch::before {
+    content: "";
+    position: absolute;
+    top: 62px;
+    left: -31px;
+    width: 28px;
+    height: 3px;
+    border-radius: 999px;
+    background: #4f9d73;
+}
+
+.gns-course-optional--branch::after {
+    content: "Optional path";
+    position: absolute;
+    top: 48px;
+    left: 8px;
+    z-index: 1;
+    padding: 4px 7px 4px 13px;
+    border-radius: 4px;
+    background: #4f9d73;
+    color: #fff;
+    font-family: "Jost", "Montserrat", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0;
+}
+
+.gns-course-optional--branch .gns-course-optional__header::before {
+    content: "";
+    position: absolute;
+    top: 57px;
+    left: -5px;
+    width: 0;
+    height: 0;
+    border-top: 6px solid transparent;
+    border-bottom: 6px solid transparent;
+    border-left: 8px solid #4f9d73;
+}
+
+.gns-course-optional__header {
+    margin-bottom: 10px;
+}
+
+.gns-course-optional__header h3 {
+    margin: 0 0 4px;
+    color: #3c3d3f;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.gns-course-optional__header p {
+    max-width: 620px;
+    margin: 0;
+    color: #3c3d3f;
+    font-size: 13px;
+    line-height: 1.35;
+}
+
+.gns-course-optional__grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.gns-course-optional__grid--single {
+    max-width: 360px;
+    grid-template-columns: 1fr;
+}
+
+.elementor .gns-course-card--optional {
+    min-height: 98px;
+    padding: 14px;
+    align-content: end;
+    display: grid;
+}
+
+.gns-course-card--optional .gns-course-card__title {
+    font-size: 15px;
+    line-height: 1.15;
+}
+
+.gns-course-card--optional .gns-course-card__action {
+    margin-top: 8px;
+    font-size: 11px;
+}
+
+.gns-course-card--s01 {
+    background-image: url("/wp-content/uploads/2021/09/Episode-01-Introduction-720.jpg");
+}
+
+.gns-course-card--s02 {
+    background-image: url("/wp-content/uploads/2021/09/Episode-02-God-720.jpg");
+}
+
+.gns-course-card--s03 {
+    background-image: url("/wp-content/uploads/2021/09/Episode-03-Creation-720.jpg");
+}
+
+.gns-course-card--s04 {
+    background-image: url("/wp-content/uploads/2021/09/Episode-04-Rebellion-720.jpg");
+}
+
+.gns-course-card--s05 {
+    background-image: url("/wp-content/uploads/2021/09/Episode-05-Promise-720.jpg");
+}
+
+.gns-course-card--s06 {
+    background-image: url("/wp-content/uploads/2021/09/Episode-06-Redemption-720.jpg");
+}
+
+.gns-course-card--s07 {
+    background-image: url("/wp-content/uploads/2021/09/Episode-07-Mission-720.jpg");
+}
+
+.gns-course-card--s08 {
+    background-image: url("/wp-content/uploads/2021/09/Episode-08-New-Creation-720.jpg");
+}
+
+.gns-course-card--s09 {
+    background-image: url("/wp-content/uploads/2021/09/Episode-09-Conclusion-720.jpg");
+}
+
+.gns-course-card--dd01a {
+    background-image: url("/wp-content/uploads/2021/09/Episode-01a-Digging-Deeper-How-Do-You-Read-It-720.jpg");
+}
+
+.gns-course-card--dd05a {
+    background-image: url("/wp-content/uploads/2021/09/Episode-05a-Digging-Deeper-Genesis-15-720.jpg");
+}
+
+.gns-course-card--dd05b {
+    background-image: url("/wp-content/uploads/2021/09/Episode-05b-Digging-Deeper-Genesis-22-720.jpg");
+}
+
+.gns-course-card--dd05c {
+    background-image: url("/wp-content/uploads/2021/09/Episode-05c-Digging-Deeper-Exodus-19-720.jpg");
+}
+
+.gns-course-card--dd05d {
+    background-image: url("/wp-content/uploads/2021/09/Episode-05d-Digging-Deeper-Moses-720.jpg");
+}
+
 @media (max-width: 767px) {
     .gns-watch-next-copy p {
         font-size: 16px;
@@ -625,6 +934,43 @@ svg.ha-btn-icon.e-font-icon-svg.e-fas-play-circle {
         right: 10px;
         padding: 5px 7px;
         font-size: 11px;
+    }
+
+    .gns-course-map {
+        padding: 36px 18px 48px;
+    }
+
+    .gns-course-map__intro h2 {
+        font-size: 30px;
+    }
+
+    .gns-course-map__intro p {
+        font-size: 16px;
+    }
+
+    .gns-course-map__path,
+    .gns-course-optional__grid,
+    .gns-course-optional__grid--single {
+        grid-template-columns: 1fr;
+    }
+
+    .gns-course-card {
+        min-height: 154px;
+    }
+
+    .gns-course-optional {
+        grid-column: auto;
+        padding-left: 18px;
+    }
+
+    .gns-course-optional--branch::before,
+    .gns-course-optional--branch::after,
+    .gns-course-optional--branch .gns-course-optional__header::before {
+        display: none;
+    }
+
+    .elementor .gns-course-card--optional {
+        min-height: 92px;
     }
 }
 
